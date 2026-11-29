@@ -34,8 +34,4 @@
             </g>
         </g>
     </g>
-    <text x="150" y="282" text-anchor="middle" fill="#2bff00" font-size="20" font-weight="bold" font-family="SFUIDisplay-Bold, Arial, sans-serif" letter-spacing="2" opacity="0">
-        櫃門已開啟
-        <animate repeatCount="3" attributeName="opacity" dur="2s" begin="0s" fill="freeze" values="0; 0; 1; 1" keyTimes="0; 0.5; 0.666667; 1" />
-    </text>
 </svg>
