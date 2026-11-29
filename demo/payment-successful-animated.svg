@@ -1,4 +1,4 @@
-<svg fill="none" height="100%" width="100%" viewBox="560 180 800 720" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<svg fill="none" height="100%" width="100%" viewBox="560 180 720 720" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
     <g opacity="0" display="inline" id="i0">
         <animate repeatCount="3" begin="0.5s; anim1.end + 1s" calcMode="discrete" dur="1.6s" values="inline; none; none; none" keyTimes="0; 0.998786; 0.99985; 1" attributeName="display" />
         <animate repeatCount="3" attributeName="opacity" dur="1.6s" begin="0.5s; anim1.end + 1s" fill="freeze" values="0; 0; 1; 0; 0" keyTimes="0; 0.191489; 0.446809; 0.702128; 1" keySplines="0 0 1 1; 0.333 0 0.667 1; 0.333 0 0.667 1; 0 0 1 1" calcMode="spline" />
@@ -99,7 +99,7 @@
         <animate repeatCount="3" begin="0.5s; anim1.end + 1s" calcMode="discrete" dur="1.6s" values="inline; none; none; none" keyTimes="0; 0.998786; 0.99985; 1" attributeName="display" />
         <animate repeatCount="3" attributeName="opacity" dur="1.6s" begin="0.5s; anim1.end + 1s" fill="freeze" values="0; 0; 1; 1" keyTimes="0; 0.574468; 0.787234; 1" keySplines="0 0 1 1; 0 0 1 1; 0 0 1 1" calcMode="spline" />
         <g transform="translate(960,864) scale(1,1) translate(0,0)">
-            <text fill="#2bff00" dominant-baseline="middle" text-anchor="middle" font-weight="700" font-size="64" font-family="SFUIDisplay-Bold, Arial, sans-serif">綁定付款成功</text>
+            <text fill="#2bff00" dominant-baseline="middle" text-anchor="middle" font-weight="700" font-size="80" font-family="SFUIDisplay-Bold, Arial, sans-serif">綁定付款成功</text>
         </g>
     </g>
 </svg>
