@@ -1,8 +1,8 @@
-<svg fill="none" height="100%" width="100%" viewBox="600 180 720 720" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<svg fill="none" height="100%" width="100%" viewBox="560 140 800 800" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
     <g opacity="0" display="inline" id="i0">
         <animate repeatCount="3" begin="0.5s; anim1.end + 1s" calcMode="discrete" dur="1.6s" values="inline; none; none; none" keyTimes="0; 0.998786; 0.99985; 1" attributeName="display" />
         <animate repeatCount="3" attributeName="opacity" dur="1.6s" begin="0.5s; anim1.end + 1s" fill="freeze" values="0; 0; 1; 0; 0" keyTimes="0; 0.191489; 0.446809; 0.702128; 1" keySplines="0 0 1 1; 0.333 0 0.667 1; 0.333 0 0.667 1; 0 0 1 1" calcMode="spline" />
-        <g transform="translate(600,180)">
+        <g transform="translate(960,540)">
             <g transform="scale(1.398,1.398)">
                 <animateTransform repeatCount="3" type="scale" attributeName="transform" dur="1.6s" begin="0.5s; anim1.end + 1s" calcMode="spline" values="1.398 1.398; 1.398 1.398; 5.351 5.351; 7.853 7.853; 7.853 7.853" keyTimes="0; 0.191489; 0.446808; 0.702128; 1" keySplines="0 0 1 1; 0.333 0 0.667 1; 0.333 0 0.667 1; 0 0 1 1" fill="freeze" />
                     <g transform="translate(0,0)">
@@ -37,7 +37,7 @@
     <g opacity="0" display="inline" id="i9">
         <animate repeatCount="3" begin="0.5s; anim1.end + 1s" calcMode="discrete" dur="1.6s" values="inline; none; none; none" keyTimes="0; 0.998786; 0.99985; 1" attributeName="display" />
         <animate repeatCount="3" attributeName="opacity" dur="1.6s" begin="0.5s; anim1.end + 1s" fill="freeze" values="0; 0; 1; 0; 0" keyTimes="0; 0.191489; 0.446809; 0.702128; 1" keySplines="0 0 1 1; 0.333 0 0.667 1; 0.333 0 0.667 1; 0 0 1 1" calcMode="spline" />
-        <g transform="translate(600,180)">
+        <g transform="translate(960,540)">
             <g transform="scale(0.9,0.9)">
                 <animateTransform repeatCount="3" type="scale" attributeName="transform" dur="1.6s" begin="0.5s; anim1.end + 1s" calcMode="spline" values="0.9 0.9; 0.9 0.9; 4.404 4.404; 5.549 5.549; 5.549 5.549" keyTimes="0; 0.191489; 0.446808; 0.702128; 1" keySplines="0 0 1 1; 0.333 0 0.667 1; 0.333 0 0.667 1; 0 0 1 1" fill="freeze" />
                 <g transform="translate(0,0)">
@@ -93,13 +93,6 @@
                 <animate repeatCount="3" fill="freeze" begin="0.5s; anim1.end + 1s" dur="1.6s" calcMode="linear" keyTimes="0; 0.297872; 0.308511; 0.319149; 0.329787; 0.340426; 0.351064; 0.361702; 0.37234; 0.382979; 0.393617; 0.404255; 0.414894; 0.457447; 0.468085; 0.478723; 0.489362; 0.5; 0.510638; 0.521277; 0.531915; 0.542553; 0.553191; 0.56383; 0.574468; 1" values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0" attributeName="stroke-dashoffset" />
                 <animate repeatCount="3" fill="freeze" begin="0.5s; anim1.end + 1s" dur="1.6s" calcMode="discrete" keyTimes="0; 0.297872; 0.299002; 1" values="none; none; inline; inline" attributeName="display" />
             </path>
-        </g>
-    </g>
-    <g opacity="0" display="inline" id="i18">
-        <animate repeatCount="3" begin="0.5s; anim1.end + 1s" calcMode="discrete" dur="1.6s" values="inline; none; none; none" keyTimes="0; 0.998786; 0.99985; 1" attributeName="display" />
-        <animate repeatCount="3" attributeName="opacity" dur="1.6s" begin="0.5s; anim1.end + 1s" fill="freeze" values="0; 0; 1; 1" keyTimes="0; 0.574468; 0.787234; 1" keySplines="0 0 1 1; 0 0 1 1; 0 0 1 1" calcMode="spline" />
-        <g transform="translate(960,864) scale(1,1) translate(0,0)">
-            <text fill="#2bff00" dominant-baseline="middle" text-anchor="middle" font-weight="700" font-size="80" font-family="SFUIDisplay-Bold, Arial, sans-serif">綁定付款成功</text>
         </g>
     </g>
 </svg>
